@@ -1,0 +1,7 @@
+# Orchestrator-only dependencies (scrapling[all] is assumed installed from this repo).
+pyyaml>=6.0
+supabase>=2.4
+resend>=2.0
+# API mode (Render web service). Not needed for pure-CLI usage.
+fastapi>=0.110
+uvicorn>=0.29

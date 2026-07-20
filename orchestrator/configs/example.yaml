@@ -1,0 +1,42 @@
+# Selector config for one site — human-editable, never embedded in Python.
+# Usage: python -m orchestrator run --domain books.toscrape.com --pages 2 --config example
+
+name: example
+start_url_template: "https://{domain}/catalogue/page-{page}.html"
+
+# CSS selector for one item container per row. Omit to extract one item per page.
+item_selector: "article.product_pod"
+
+# Used by block detection: if a page has none of these AND a tiny body,
+# it counts as "unexpectedly empty" and triggers tier escalation.
+expect_selector: "article.product_pod"
+
+# Set true only for sites confirmed to need JS-driven interaction
+# (click pagination, infinite scroll) — forces the job to start at Tier 3.
+requires_js: false
+
+# Respect robots.txt: disallowed paths are counted + skipped, never forced.
+robots_txt_obey: true
+
+# Optional politeness overrides (defaults come from env/settings):
+# concurrent_requests: 2
+# download_delay: 1.0
+
+fields:
+  title:
+    selector: "h3 a"
+    attr: title
+    type: text
+    required: true
+  price:
+    selector: ".price_color"
+    type: price
+  link:
+    selector: "h3 a"
+    attr: href
+    type: url
+  # Example of a custom shape check:
+  # sku:
+  #   selector: ".sku"
+  #   type: regex
+  #   pattern: "^[A-Z]{2}-\\d{4}$"
