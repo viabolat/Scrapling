@@ -59,13 +59,9 @@ pip install "scrapling[ai]"
 scrapling install
 ```
 
-Or use the Docker image directly from the Docker registry:
+Or build the Docker image locally from the repository's `Dockerfile`:
 ```bash
-docker pull pyd4vinci/scrapling
-```
-Or download it from the GitHub registry:
-```bash
-docker pull ghcr.io/d4vinci/scrapling:latest
+docker build -t scrapling .
 ```
 
 ## Setting up the MCP Server
@@ -129,7 +125,7 @@ If you are using the Docker image, then it would be something like
     "ScraplingServer": {
       "command": "docker",
       "args": [
-        "run", "-i", "--rm", "pyd4vinci/scrapling", "mcp"
+        "run", "-i", "--rm", "scrapling", "mcp"
       ]
     }
   }
@@ -313,7 +309,7 @@ We will gradually go from simple prompts to more complex ones. We will use Claud
     Use Scrapling MCP to do the following in this order:
 
     1. Open a stealthy browser session with headless mode off.
-    2. Go to this page and collect the number of stars: https://github.com/D4Vinci/Scrapling
+    2. Go to this page and collect the number of stars: https://github.com/viabolat/Scrapling
     3. From the README, get the URL that shows the number of downloads and go to it.
     4. Get the number of downloads and the top 3 countries from the graph.
     5. Prepare a report with the results.

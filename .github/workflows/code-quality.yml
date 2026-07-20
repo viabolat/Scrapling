@@ -4,24 +4,20 @@ on:
   push:
     branches:
       - main
-      - dev
     paths-ignore:
       - '*.md'
       - '**/*.md'
       - 'docs/**'
-      - 'images/**'
       - '.github/**'
       - 'agent-skill/**'
       - '!.github/workflows/code-quality.yml'  # Always run when this workflow changes
   pull_request:
     branches:
       - main
-      - dev
     paths-ignore:
       - '*.md'
       - '**/*.md'
       - 'docs/**'
-      - 'images/**'
       - '.github/**'
       - 'agent-skill/**'
       - '*.yml'

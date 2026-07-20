@@ -10,10 +10,10 @@ description = "Scrapling is an undetectable, powerful, flexible, high-performanc
 readme = {file = "README.md", content-type = "text/markdown"}
 license = {file = "LICENSE"}
 authors = [
-    {name = "Karim Shoair", email = "karim.shoair@pm.me"}
+    {name = "viabolat", email = "dev.ahmet.bolat@gmail.com"}
 ]
 maintainers = [
-    {name = "Karim Shoair", email = "karim.shoair@pm.me"}
+    {name = "viabolat", email = "dev.ahmet.bolat@gmail.com"}
 ]
 keywords = [
     "web-scraping",
@@ -96,13 +96,13 @@ all = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/D4Vinci/Scrapling"
-Changelog = "https://github.com/D4Vinci/Scrapling/releases"
+Homepage = "https://github.com/viabolat/Scrapling"
+Changelog = "https://github.com/viabolat/Scrapling/releases"
 Documentation = "https://scrapling.readthedocs.io/en/latest/"
-Repository = "https://github.com/D4Vinci/Scrapling"
-"Bug Tracker" = "https://github.com/D4Vinci/Scrapling/issues"
+Repository = "https://github.com/viabolat/Scrapling"
+"Bug Tracker" = "https://github.com/viabolat/Scrapling/issues"
 "Discord" = "https://discord.gg/EMgGbDceNQ"
-"Release Notes" = "https://github.com/D4Vinci/Scrapling/releases"
+"Release Notes" = "https://github.com/viabolat/Scrapling/releases"
 
 [project.scripts]
 scrapling = "scrapling.cli:main"

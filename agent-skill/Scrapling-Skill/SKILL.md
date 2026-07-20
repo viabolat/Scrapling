@@ -51,14 +51,10 @@ scrapling install --force
 Make note of the `scrapling` binary path and use it instead of `scrapling` from now on with all commands (if `scrapling` is not on `$PATH`).
 
 ### Docker
-Another option if the user doesn't have Python or doesn't want to use it is to use the Docker image, but this can be used only in the commands, so no writing Python code for scrapling this way:
+Another option if the user doesn't have Python or doesn't want to use it is to use the Docker image, but this can be used only in the commands, so no writing Python code for scrapling this way. Build it locally from the repository's `Dockerfile`:
 
 ```bash
-docker pull pyd4vinci/scrapling
-```
-or
-```bash
-docker pull ghcr.io/d4vinci/scrapling:latest
+docker build -t scrapling .
 ```
 
 ## CLI Usage
@@ -401,7 +397,7 @@ You already had a good glimpse of what the library can do. Use the references be
 - `references/spiders` - Everything you need to write spiders, proxy rotation, and advanced features. It follows a Scrapy-like format
 - `references/integrations/scrapy.md` - Using Scrapling's parsing API inside existing Scrapy projects through the `scrapling_response` decorator
 - `references/migrating_from_beautifulsoup.md` - A quick API comparison between scrapling and Beautifulsoup
-- `https://github.com/D4Vinci/Scrapling/tree/main/docs` - Full official docs in Markdown for quick access (use only if current references do not look up-to-date).
+- `https://github.com/viabolat/Scrapling/tree/main/docs` - Full official docs in Markdown for quick access (use only if current references do not look up-to-date).
 
 This skill encapsulates almost all the published documentation in Markdown, so don't check external sources or search online without the user's permission.
 

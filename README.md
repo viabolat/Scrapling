@@ -94,7 +94,7 @@ MySpider().start()
 - 📝 **Auto Selector Generation**: Generate robust CSS/XPath selectors for any element.
 - 🔌 **Familiar API**: Similar to Scrapy/BeautifulSoup with the same pseudo-elements used in Scrapy/Parsel.
 - 📘 **Complete Type Coverage**: Full type hints for excellent IDE support and code completion. The entire codebase is automatically scanned with **PyRight** and **MyPy** with each change.
-- 🔋 **Ready Docker image**: With each release, a Docker image containing all browsers is automatically built and pushed.
+- 🔋 **Ready Docker image**: A `Dockerfile` containing all extras and browsers is included — build it locally with `docker build -t scrapling .`.
 
 ## Getting Started
 

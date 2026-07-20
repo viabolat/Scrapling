@@ -44,52 +44,6 @@ class MySpider(Spider):
 MySpider().start()
 ```
 
-## Top Sponsors 
-
-<style>
-.ad {
-    width:240px;
-    height:100px;
-}
-
-</style>
-
-<!-- sponsors -->
-<div style="text-align: center;">
-  <a href="https://proxidize.com/?utm_source=github&utm_medium=sponsorship&utm_campaign=scrapling&utm_content=d4vinci" target="_blank" title="Clean Proxies with No Nonsense.">
-    <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/proxidize.png" class="ad">
-  </a>
-  <a href="https://coldproxy.com/?utm_source=scrapling&utm_medium=github&utm_campaign=coldproxy&utm_content=platinum_sponsor" target="_blank" title="Residential, IPv6 & Datacenter Proxies for Web Scraping">
-    <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/coldproxy.png" class="ad">
-  </a>
-  <a href="https://hypersolutions.co/?utm_source=github&utm_medium=readme&utm_campaign=scrapling" target="_blank" title="Bot Protection Bypass API for Akamai, DataDome, Incapsula & Kasada">
-    <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/HyperSolutions.png" class="ad">
-  </a>
-  <a href="https://evomi.com?utm_source=github&utm_medium=banner&utm_campaign=d4vinci-scrapling" target="_blank" title="Evomi is your Swiss Quality Proxy Provider, starting at $0.49/GB">
-    <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/evomi.png" class="ad">
-  </a>
-  <a href="https://tikhub.io/?utm_source=github.com/D4Vinci/Scrapling&utm_medium=marketing_social&utm_campaign=retargeting&utm_content=carousel_ad" target="_blank" title="Unlock the Power of Social Media Data & AI">
-    <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/TikHub.jpg" class="ad">
-  </a>
-  <a href="https://petrosky.io/d4vinci" target="_blank" title="PetroSky delivers cutting-edge VPS hosting.">
-    <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/petrosky.png" class="ad">
-  </a>
-  <a href="https://substack.thewebscraping.club/p/scrapling-hands-on-guide?utm_source=github&utm_medium=repo&utm_campaign=scrapling" target="_blank" title="The #1 newsletter dedicated to Web Scraping">
-    <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/TWSC.png" class="ad">
-  </a>
-  <a href="https://www.swiftproxy.net/?ref=D4Vinci" target="_blank" title="Scalable Solutions for Web Data Access">
-    <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/SwiftProxy.png" class="ad">
-  </a>
-  <a href="https://go.nodemaven.com/scraplingjune" target="_blank" title="Proxies with the Highest IP Scores">
-    <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/NodeMaven.svg" class="ad">
-  </a>
-  <br />
-  <br />
-</div>
-<!-- /sponsors -->
-
-<i><sub>Do you want to show your ad here? Click [here](https://github.com/sponsors/D4Vinci), choose a plan, and enjoy the rest of the perks!</sub></i>
-
 ## Key Features
 
 ### Spiders - A Full Crawling Framework
@@ -133,15 +87,15 @@ MySpider().start()
 - 📝 **Auto Selector Generation**: Generate robust CSS/XPath selectors for any element.
 - 🔌 **Familiar API**: Similar to Scrapy/BeautifulSoup with the same pseudo-elements used in Scrapy/Parsel.
 - 📘 **Complete Type Coverage**: Full type hints for excellent IDE support and code completion. The entire codebase is automatically scanned with **PyRight** and **MyPy** with each change.
-- 🔋 **Ready Docker image**: With each release, a Docker image containing all browsers is automatically built and pushed.
+- 🔋 **Ready Docker image**: A `Dockerfile` containing all extras and browsers is included — build it locally with `docker build -t scrapling .`.
 
 
 ## Star History
 Scrapling’s GitHub stars have grown steadily since its release (see chart below).
 
 <div id="chartContainer">
-  <a href="https://github.com/D4Vinci/Scrapling">
-    <img id="chartImage" alt="Star History Chart" loading="lazy" src="https://api.star-history.com/svg?repos=D4Vinci/Scrapling&type=Date" height="400"/>
+  <a href="https://github.com/viabolat/Scrapling">
+    <img id="chartImage" alt="Star History Chart" loading="lazy" src="https://api.star-history.com/svg?repos=viabolat/Scrapling&type=Date" height="400"/>
   </a>
 </div>
 
@@ -152,7 +106,7 @@ const observer = new MutationObserver((mutations) => {
       const colorMedia = document.body.getAttribute('data-md-color-media');
       const isDarkScheme = document.body.getAttribute('data-md-color-scheme') === 'slate';
       const chartImg = document.querySelector('#chartImage');
-      const baseUrl = 'https://api.star-history.com/svg?repos=D4Vinci/Scrapling&type=Date';
+      const baseUrl = 'https://api.star-history.com/svg?repos=viabolat/Scrapling&type=Date';
       
       if (colorMedia === '(prefers-color-scheme)' ? isDarkScheme : colorMedia.includes('dark')) {
         chartImg.src = `${baseUrl}&theme=dark`;
@@ -219,15 +173,10 @@ pip install scrapling
      Don't forget that you need to install the browser dependencies with `scrapling install` after any of these extras (if you didn't already)
 
 ### Docker
-You can also install a Docker image with all extras and browsers with the following command from DockerHub:
+A `Dockerfile` with all extras and browsers is included in the repository root — build it locally with:
 ```bash
-docker pull pyd4vinci/scrapling
+docker build -t scrapling .
 ```
-Or download it from the GitHub registry:
-```bash
-docker pull ghcr.io/d4vinci/scrapling:latest
-```
-This image is automatically built and pushed using GitHub Actions and the repository's main branch.
 
 ## How the documentation is organized
 Scrapling has extensive documentation, so we try to follow the [Diátaxis documentation framework](https://diataxis.fr/).
@@ -236,11 +185,10 @@ Scrapling has extensive documentation, so we try to follow the [Diátaxis docume
 
 If you like Scrapling and want to support its development:
 
-- ⭐ Star the [GitHub repository](https://github.com/D4Vinci/Scrapling)
+- ⭐ Star the [GitHub repository](https://github.com/viabolat/Scrapling)
 - 🚀 Follow us on [Twitter](https://x.com/Scrapling_dev) and join the [discord server](https://discord.gg/EMgGbDceNQ)
-- 💝 Consider [sponsoring the project or buying me a coffee](donate.md) :wink:
-- 🐛 Report bugs and suggest features through [GitHub Issues](https://github.com/D4Vinci/Scrapling/issues)
+- 🐛 Report bugs and suggest features through [GitHub Issues](https://github.com/viabolat/Scrapling/issues)
 
 ## License
 
-This project is licensed under the BSD-3 License. See the [LICENSE](https://github.com/D4Vinci/Scrapling/blob/main/LICENSE) file for details.
+This project is licensed under the BSD-3 License. See the [LICENSE](https://github.com/viabolat/Scrapling/blob/main/LICENSE) file for details.

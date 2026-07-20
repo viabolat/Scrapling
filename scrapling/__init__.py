@@ -1,4 +1,4 @@
-__author__ = "Karim Shoair (karim.shoair@pm.me)"
+__author__ = "viabolat (dev.ahmet.bolat@gmail.com)"
 __version__ = "0.4.11"
 __copyright__ = "Copyright (c) 2024 Karim Shoair"
 

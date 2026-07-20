@@ -204,11 +204,10 @@ scrapling mcp --http
 scrapling mcp --http --host 127.0.0.1 --port 8000
 ```
 
-Docker alternative:
+Docker alternative (build the image locally first with `docker build -t scrapling .`):
 
 ```bash
-docker pull pyd4vinci/scrapling
-docker run -i --rm pyd4vinci/scrapling mcp
+docker run -i --rm scrapling mcp
 ```
 
 ## Custom browser executable

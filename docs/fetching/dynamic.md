@@ -199,7 +199,7 @@ page = DynamicFetcher.fetch('https://example.com', proxy='http://username:passwo
 ### Downloading Files
 
 ```python
-page = DynamicFetcher.fetch('https://raw.githubusercontent.com/D4Vinci/Scrapling/main/docs/assets/main_cover.png')
+page = DynamicFetcher.fetch('https://raw.githubusercontent.com/viabolat/Scrapling/main/docs/assets/main_cover.png')
 
 with open(file='main_cover.png', mode='wb') as f:
     f.write(page.body)
